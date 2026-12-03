@@ -12,12 +12,19 @@
 ---
 
 ## 📌 Project Overview
-In most healthcare settings, patient data is kept in separate silos. Clinical measurements (blood pressure, blood glucose, ECG) are tracked independently from daily lifestyle habits (stress, sleep patterns, physical activity). **VitalSync** bridges this gap by unifying clinical and behavioral data into an interactive Power BI dashboard for early stroke and heart disease risk prediction.
+
+In most healthcare settings, patient data is kept in separate silos. Clinical measurements (blood glucose, blood pressure, ECG) are tracked independently from lifestyle and behavioral risk factors. **VitalSync** bridges this gap by unifying clinical and behavioral data into an interactive dashboard for early diabetes, stroke, and heart disease risk analysis.
 
 ## 🛠️ Tools & Technologies
-* **Data Extraction & Transformation (ETL):** Microsoft Excel (Power Query)
+
+* **Data Extraction & Transformation (ETL):** Microsoft Power BI (Power Query)
+* **Data Visualization & Dashboards:** Microsoft Power BI, Microsoft Excel
 * **Data Modeling & Analytics:** Microsoft Power BI (DAX, Star Schema)
-* **Documentation & Version Control:** Microsoft Word, GitHub
+* **Collaboration & Documentation:** Microsoft Word, GitHub
+* **Presentation:** Microsoft PowerPoint
 
 ## 📁 Repository Structure
-* `Phase_1_Documentation/`: Contains initial project planning, literature review, and business requirements.
+
+* `Phase_1_Documentation/` : Contains initial project planning, literature review, and business requirements.
+* `Power BI Dashboard/` : Contains the interactive Power BI dashboard file (`VitalSync Healthcare Dashboard.pbix`).
+* `Project Material (DONT MODIFY)/` : Contains project reference materials and datasets.
