@@ -28,3 +28,5 @@ In most healthcare settings, patient data is kept in separate silos. Clinical me
 * `Phase_1_Documentation/` : Contains initial project planning, literature review, and business requirements.
 * `Power BI Dashboard/` : Contains the interactive Power BI dashboard file (`VitalSync Healthcare Dashboard.pbix`).
 * `Project Material (DONT MODIFY)/` : Contains project reference materials and datasets.
+* **`Excel Dashboard/`** : Contains the interactive Excel dashboards for Diabetes, Heart, and Stroke cases built with PivotTables and Slicers.
+* **`Project Presentation/`** : Contains the final project presentation slides (`final_VitalSync_DEPI_Presentation-1.pptx`) and demo walkthrough.
